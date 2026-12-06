@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T14:21:21.198360+00:00",
+  "updatedAt": "2026-12-06T14:24:35.874142+00:00",
   "items": [
     {
       "id": "8f23b575de141091e59d",
@@ -38,6 +38,19 @@
         "Ictus",
         "Neurociencia",
         "Atención"
+      ]
+    },
+    {
+      "id": "bc6721194552981569e5",
+      "source": "eia.media",
+      "title": "Is it possible to restore memory after a stroke and what factors affect it? Neuropsychologist responds - eia.media",
+      "description": "Is it possible to restore memory after a stroke and what factors affect it? Neuropsychologist responds eia.media",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOR1ZReE9Cd2VHVXNfMHRkRktLc2tfXzJGbUVLZ0N5b2luekVJdnJxcHI0ZjRSaDdDWDBPckFhbWFpUFlUNktmendXWDEzWWJBMGVtNkJkM2VvOE9jQnRyRXNBVzUyUm1keGRFMlpudzZFNXVrLU1PWGdoQVlWZlZJcThJTlg4T0ZHWnBfTUVGY3Q2YlJaQ3dRRG1ValI4Z0RNMDB5YzhYOUJGTVFFR1VxUXBvd2VQM0U?oc=5",
+      "publishedAt": "2026-11-17T08:00:00+00:00",
+      "loadedAt": "2026-12-06T14:24:35.874142+00:00",
+      "tags": [
+        "Ictus",
+        "Memoria"
       ]
     },
     {
