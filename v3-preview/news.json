@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T16:58:51.278069+00:00",
+  "updatedAt": "2026-12-08T16:42:36.348844+00:00",
   "items": [
     {
       "id": "8f23b575de141091e59d",
@@ -1425,6 +1425,19 @@
       "loadedAt": "2026-10-24T05:41:58.956537+00:00",
       "tags": [
         "Atención"
+      ]
+    },
+    {
+      "id": "dc595e2674c3e2235036",
+      "source": "NeurologyLive",
+      "title": "Targeting Memory and Learning Deficits in MS Through Combined Cognitive Rehabilitation and Exercise With Virtual Reality: Carly Wender, PhD - NeurologyLive",
+      "description": "Targeting Memory and Learning Deficits in MS Through Combined Cognitive Rehabilitation and Exercise With Virtual Reality: Carly Wender, PhD NeurologyLive",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYTJtREpDMXBWdTlPRFA2eG4tdFJBVk1fZ1ByNlZZTTBQRGoxNVgtNjhNU1lkS2tYSkZqaHlCcnAxR0prNkpJbXl6ZWFpRXRHNG5uNDhaZEFucmNmQkVMVURzTUdCQ19ROTUtd0JnSkZVa2ItM0ZEM0s0Y0pxMVVXb0dJdDNYbGFoMXFGVDNYMndURkFKNVpKREtxNWVJMU1UVlJlWm5tSlU4WDBIX1ZKS0JIa1pfbURfbFRzTnJDTQ?oc=5",
+      "publishedAt": "2024-02-09T08:00:00+00:00",
+      "loadedAt": "2026-12-08T16:42:36.348844+00:00",
+      "tags": [
+        "Memoria",
+        "Rehabilitación"
       ]
     },
     {
