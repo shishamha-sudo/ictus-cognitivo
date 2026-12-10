@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T18:57:18.451838+00:00",
+  "updatedAt": "2026-12-10T20:52:17.349137+00:00",
   "items": [
     {
       "id": "8f23b575de141091e59d",
@@ -317,6 +317,18 @@
       "loadedAt": "2026-10-19T05:42:04.651355+00:00",
       "tags": [
         "Atención"
+      ]
+    },
+    {
+      "id": "7c5825331100b47f3a7f",
+      "source": "Frontiers",
+      "title": "Clinical Neurophonetic mechanisms of complex Arabic phoneme articulation: implications for motor and cognitive rehabilitation - Frontiers",
+      "description": "Clinical Neurophonetic mechanisms of complex Arabic phoneme articulation: implications for motor and cognitive rehabilitation Frontiers",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQWdqN2pLYUxlcHFVU0RDNHJFcTlhSUZsNGlpLXd4UUhjcjhVOTllekZ2M0tMRzA0dGZDSEIwQmlyLTNuNElRcksyYnMyMkhkR0hVdktvSURpOElnenFUeWx6c20xa2lseGZaTHh2TkEzUzBiRTVIeVB5ZDg2aFFFTktNQzNBaDZXWjJ3VkJyZDNQYWZhellPZjByTGE?oc=5",
+      "publishedAt": "2026-08-03T04:32:16+00:00",
+      "loadedAt": "2026-12-10T20:52:17.349137+00:00",
+      "tags": [
+        "Rehabilitación"
       ]
     },
     {
@@ -983,6 +995,18 @@
       "loadedAt": "2026-10-28T05:51:51.843037+00:00",
       "tags": [
         "Rehabilitación",
+        "Neurociencia"
+      ]
+    },
+    {
+      "id": "68a7678ae620cad45fe6",
+      "source": "National Geographic",
+      "title": "Going to the beach is good for your brain, according to science - National Geographic",
+      "description": "Going to the beach is good for your brain, according to science National Geographic",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSGE3alREblBwQkZIQkFJQ01Ka092MHFLdkZWQWhmelhoUlQxOHlDczFjV181aEl1UWdrcWpPeE1hR0RFVzZmQl9JeUYxWnJxZlNnQ01UN2VzRGRsc0Z5VlJGbFR3eGJMeHE1WVdJMV85dExCQVFrdG5maEMycnREVEVHRmZOLThMWVBDcw?oc=5",
+      "publishedAt": "2025-05-22T07:00:00+00:00",
+      "loadedAt": "2026-12-10T20:52:17.349137+00:00",
+      "tags": [
         "Neurociencia"
       ]
     },
@@ -2255,6 +2279,16 @@
         "Rehabilitación",
         "Neurociencia"
       ]
+    },
+    {
+      "id": "150d22eb5d296873947d",
+      "source": "University of Nottingham",
+      "title": "£1.1m study to reduce cognitive problems in people with MS - University of Nottingham",
+      "description": "£1.1m study to reduce cognitive problems in people with MS University of Nottingham",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTnJ1aEJaZ3ZudUZ0dndILXpkSWw4b2I4aTd3di01SVZobmduNGdjdUVPbUtPbENDZUU3UGFfTnA4cDdzMGFtN0t2RlROTTNyTHV2Y2VHd3JsRnFlck5PVEpyXzNWdnhvTU1QZ0VrV19KUHRVdk9Sb1lscUluWTV6YVdnbjAtUkd1bmlRdTI3N2MwWVM2TjdHMFBHSGFieFJoWkpXQlJSRWVRLTdKMzIyWmZKZTVrUjlWWW5FbA?oc=5",
+      "publishedAt": "2015-03-25T07:00:00+00:00",
+      "loadedAt": "2026-12-10T20:52:17.349137+00:00",
+      "tags": []
     },
     {
       "id": "6421a076489b813c67ec",
