@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-11T21:57:38.767623+00:00",
+  "updatedAt": "2026-12-12T20:43:31.643298+00:00",
   "items": [
+    {
+      "id": "a3a172d7f03a31576daa",
+      "source": "Bioengineer.org",
+      "title": "VR Review Finds Cognitive Gains After Stroke, With Important Limits - Bioengineer.org",
+      "description": "VR Review Finds Cognitive Gains After Stroke, With Important Limits Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT2ZiTW12OVZUV1B4MGRxejE1a1JFNFdObVRTdXhOS1JCMHVfUEpITWdvY1pDWVhPS3NBalpnNzNCRE13NVNTU2xPY3VTWll6Sl9NUHZidDNERE5uaXY1X19ndmdfQWNZZ25hR1A5dHNIa3JDaXBRenhwUjJ4VUxtQmdmQkNzYlZPYXBYbEF5eVo5R0I4SEE?oc=5",
+      "publishedAt": "2026-12-12T05:08:42+00:00",
+      "loadedAt": "2026-12-12T20:43:31.643298+00:00",
+      "tags": [
+        "Ictus"
+      ]
+    },
     {
       "id": "8f23b575de141091e59d",
       "source": "CORDIS",
@@ -1461,6 +1473,19 @@
       "loadedAt": "2026-12-08T16:42:36.348844+00:00",
       "tags": [
         "Memoria",
+        "Rehabilitación"
+      ]
+    },
+    {
+      "id": "93979ab199818945dcff",
+      "source": "Frontiers",
+      "title": "Understanding and Predicting Cognitive Improvement of Young Adults in Ischemic Stroke Rehabilitation Therapy - Frontiers",
+      "description": "Understanding and Predicting Cognitive Improvement of Young Adults in Ischemic Stroke Rehabilitation Therapy Frontiers",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYkd1MFp5NjAzaDFhWE52c2Fic0htRjN1aEYwQk1nZkxucGY0NXh3cl9STDRlUUpqYXFLUDltVnl1VFdpVXZhRnNPcVZKNThfMUlLczFEbDQ0VG9wb3FXX19XSUhrcFVHakt0RzlXclpQNWZaejBvLXJiWGx5b2hGbW1WRngwczhwYk9WOWo3bw?oc=5",
+      "publishedAt": "2024-02-08T21:24:05+00:00",
+      "loadedAt": "2026-12-12T20:43:31.643298+00:00",
+      "tags": [
+        "Ictus",
         "Rehabilitación"
       ]
     },
