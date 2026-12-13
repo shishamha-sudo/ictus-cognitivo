@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T20:43:31.643298+00:00",
+  "updatedAt": "2026-12-13T19:55:46.182707+00:00",
   "items": [
     {
       "id": "a3a172d7f03a31576daa",
@@ -805,6 +805,16 @@
       ]
     },
     {
+      "id": "b9d364f717e1c193aa2d",
+      "source": "NR Times",
+      "title": "Transcranial direct current stimulation (tDCS): A modern approach to cognitive and emotional enhancement? - NR Times",
+      "description": "Transcranial direct current stimulation (tDCS): A modern approach to cognitive and emotional enhancement? NR Times",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeWFkUVlqTVZfeGxDM2NxcFFNbnI2RFFuUFpzLWZxdzRwNkxBcVZtOW92WlhiM0E3ZV83Qk9ZNTROeDI3SmxFcTNWN2Y4ZjN1Q2hKWUdGMV9IcmtGTmdTSm5mZ1FtZHBLaEpGbldWSXNlUFVUMGRzTHM3NUczc25Xb2hmQUI0SWRYQkZ5Snlvc0x4SkVjS3F0WmxlUmsxOTNBTGk5Q1VUTFRzY2JuSmtlTDV2NlFKZEcwMzZnNk42ZFZ0NWcwQjVkQ1lB?oc=5",
+      "publishedAt": "2025-11-12T08:00:00+00:00",
+      "loadedAt": "2026-12-13T19:55:46.182707+00:00",
+      "tags": []
+    },
+    {
       "id": "87fdc4ba0d27bb1caa6e",
       "source": "Nature",
       "title": "Cognitive rehabilitation in anxiety disorders: a systematic review and meta-analysis of randomized controlled trials - Nature",
@@ -1549,6 +1559,18 @@
       ]
     },
     {
+      "id": "71f846c3109ee96a49fb",
+      "source": "Cambridge University Press & Assessment",
+      "title": "Effectiveness of teleneuropsychological rehabilitation: Systematic review of randomized controlled trials - Cambridge University Press & Assessment",
+      "description": "Effectiveness of teleneuropsychological rehabilitation: Systematic review of randomized controlled trials Cambridge University Press & Assessment",
+      "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOUlFJSnR0NW5PSzF6N19FSFBEMXZCTk5wdDVpY0oyQ0J5VEJDd2tEZ3lHWjg3UnFNMFNVNUdneFZEdEJ5QjZkRmd6Ul9BSnBTaFlYWUlmSkU3bTdtTmJYVUZsVzRuN2NOU1p3RGZYdVJGTEtwUkFpRUFfQ2dBMGVhcXpxdlV6MWNpOXNkZ0pSU0Y0QUYxTlY0VjVvSWItSGJNUUstSzFkWXctZndDYnBMVzN5TXZLV3VqZDFPc3FJZDJiNllxdW5ZS3ptc0pRdVNtc2FwQktJRWZsbEdpRnBlbzhIRmY5b211SlVrYnBtRm14VWlyMjlrNlk4bWludkVvLUM2V2htNXh2X1IwX1hEamVnWVFZZ1lDcEdDN2tNTVNXTTZ0WGVMNmtIM1FJcVBPeWpFdGtmZHkzOTBKcVJHX2JyYTVJVUl5YV81aF9xclA2TnBGdFVkX0xtQVVxUQ?oc=5",
+      "publishedAt": "2023-09-25T07:00:00+00:00",
+      "loadedAt": "2026-12-13T19:55:46.182707+00:00",
+      "tags": [
+        "Rehabilitación"
+      ]
+    },
+    {
       "id": "c457bcf55d4d766abff7",
       "source": "Frontiers",
       "title": "Web-based psychoeducational interventions for managing cognitive impairment–a systematic review - Frontiers",
@@ -1906,6 +1928,18 @@
       "loadedAt": "2026-10-26T05:44:58.668049+00:00",
       "tags": [
         "Ictus",
+        "Rehabilitación"
+      ]
+    },
+    {
+      "id": "b00fb911c092d953622c",
+      "source": "El Periódico de Aragón",
+      "title": "Grupo 5 CIAN. Un nuevo centro especializado en neurorrehabilitación en Zaragoza - El Periódico de Aragón",
+      "description": "Grupo 5 CIAN. Un nuevo centro especializado en neurorrehabilitación en Zaragoza El Periódico de Aragón",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcHRMNHdBY2RNRm43V212LVdTaERaUXEtay0ybEtaazNKR2owZnZQZkxadDlBMFdfWVBJMTdLakpoalVaT0hnZjdYZDdNNnczMXo0Q2djNDVjZ21QTERoOGNENDhBZHJtNHc5TlBCTWVqcnMzY0tWMkhyV0VqRU9Fa0dDOUtuQ1JmbjQxVkR0THhzdmN0VFg40gGcAUFVX3lxTE1CbnVfUG1HUUE1LWdYQ2ludGtIMk9PM1ZVYVJfV2hrdE1tTUd6SnlFdWRuRlJsaFZlRTdrWjhfZlZWeFhUaHlkZVNEbE4wRUNXTTk4azZuLXJ5bTZoTnlwTW5ZZDVuendBU1dqS25jT3Mwa21oUFM2aks0SmNKWmlBMDZYbTlrU2R6N1NaREJpWExUX2o1OXplWW5McA?oc=5",
+      "publishedAt": "2021-04-07T07:00:00+00:00",
+      "loadedAt": "2026-12-13T19:55:46.182707+00:00",
+      "tags": [
         "Rehabilitación"
       ]
     },
