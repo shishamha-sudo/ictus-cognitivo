@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T22:37:34.724535+00:00",
+  "updatedAt": "2026-12-16T01:09:57.097214+00:00",
   "items": [
     {
       "id": "a3a172d7f03a31576daa",
@@ -948,6 +948,19 @@
       ]
     },
     {
+      "id": "f088692c33155a7ebddb",
+      "source": "Frontiers",
+      "title": "Integrative cognitive neuropsychological program emphasizing brain response to enhance inhibitory control among substance abusers at the alternative rehabilitation communities in Eastern Thailand - Frontiers",
+      "description": "Integrative cognitive neuropsychological program emphasizing brain response to enhance inhibitory control among substance abusers at the alternative rehabilitation communities in Eastern Thailand Frontiers",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOU5QN0RxNlVUdmJaVl8wWl9mTEdfZ1UtbnJ6OGFQSGhoNWpJTXd1LVpDekV4QjZQOVhsZ3hMM0RRM3VPcEVib2Q5dGhvZ25zeTB1QVhzQWNudnZJVkNoZU45ZGtTcHdZdU9xV3RuOGE5NndFUF96QWw3M05kdlJwYXIzUHl4RTQxbUlWR1Z0WTMtZw?oc=5",
+      "publishedAt": "2025-07-29T03:36:30+00:00",
+      "loadedAt": "2026-12-16T01:09:57.097214+00:00",
+      "tags": [
+        "Rehabilitación",
+        "Neurociencia"
+      ]
+    },
+    {
       "id": "4c9272e99d96782d4e83",
       "source": "Nature",
       "title": "The role of virtual reality-based cognitive training in enhancing motivation and cognitive functions in individuals with chronic stroke - Nature",
@@ -1708,6 +1721,18 @@
       "tags": [
         "Ictus",
         "Memoria"
+      ]
+    },
+    {
+      "id": "983cd88af0b9e5a0de36",
+      "source": "Frontiers",
+      "title": "Effects of dual-task training in patients with post-stroke cognitive impairment: A randomized controlled trial - Frontiers",
+      "description": "Effects of dual-task training in patients with post-stroke cognitive impairment: A randomized controlled trial Frontiers",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZENOOG8tdlB2UWZhdXRpbnZ1SVNuSy1jWkFlOU5nTTJJWW1Xd2JMM1Y5NkhEOEo3Q3YyOERKRVVYb2xIMXNZcGh0dmRxYWY5UjY3NmQ1U0lzXzZjR1c5UjV4Si1CakdlT1p0T2oyaFRwV2ZPMHM1QldnTUg4b1NsQXJwX1BjSG9DWjMxTThnRUg?oc=5",
+      "publishedAt": "2022-10-23T07:00:00+00:00",
+      "loadedAt": "2026-12-16T01:09:57.097214+00:00",
+      "tags": [
+        "Ictus"
       ]
     },
     {
