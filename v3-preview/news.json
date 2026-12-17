@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-16T15:57:51.331285+00:00",
+  "updatedAt": "2026-12-17T11:40:08.940822+00:00",
   "items": [
+    {
+      "id": "199d158b525ee23b9b0d",
+      "source": "Daijiworld",
+      "title": "NIMHANS develops music-based programme for brain injury survivors - Daijiworld",
+      "description": "NIMHANS develops music-based programme for brain injury survivors Daijiworld",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KNFNDQ0lGaUZpVmVicHhHMFZFSUkwZHI5Z0pndllPUF81cVVQMzItbFZFcXhNckxWTXZmVnlGOGJMZVdGN2Y1VVBOTnluNUpFMlBzY3drdF9oTlhFWTFIbUJxSjZTTkVHU3c?oc=5",
+      "publishedAt": "2026-12-17T05:56:53+00:00",
+      "loadedAt": "2026-12-17T11:40:08.940822+00:00",
+      "tags": [
+        "Neurociencia"
+      ]
+    },
+    {
+      "id": "106a310ccd0133e43627",
+      "source": "The New Indian Express",
+      "title": "CogniTune: Music-based therapy for survivors of traumatic brain injury - The New Indian Express",
+      "description": "CogniTune: Music-based therapy for survivors of traumatic brain injury The New Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTnROVzNGaG5qRm1pN21kXzJBUWhoNzdNMEpMSmY5Nm5NZ3ZUY1NMYnZYX253Y1FTUksta0lpS2g5RGpYRUNiaFU4TmVWUUVtcHh5dVR3c1pIY2JGVU40SFl2dG5XQkdVVFBGVllQLThiY3A1b182U2hYSWZGbWh5c1dEUmRHbXhDU2lua21tM1pkNzZIWVByckZPWTJIWVVEQ3BzbXEyYXdHdWNSZW5lM09SSnlOUG5uckF3M1pod1I0Y3JvOTRrN2ZNQdIB2AFBVV95cUxPTkdaZ29SbDRfTTFpTm16UDFmM2R0RUFKc2hRdVc4M2xpbWctVjRIaXhabVNoV3lWLV9CYzVyWkVDZDc0SHBOUmdNWmNabHV0OFVjS0hwTnk0UURzWGlUR0FiX3lYUGRPX19RQXBjS2tFeDRtRjA1ajNnSlBTXzJ1emJ6S1NwLVZ1UFdYQWc3dTJNMXRfakw0WWhSeFBTX2ZZS3ZkcHJ0cWt0a1ZnVkVWeXBEbkR6UnBidDFndFJCY1pVM2hqY2V0bWdPRlBNX1ZKdk9jaElLMFI?oc=5",
+      "publishedAt": "2026-12-17T02:20:55+00:00",
+      "loadedAt": "2026-12-17T11:40:08.940822+00:00",
+      "tags": [
+        "Neurociencia"
+      ]
+    },
     {
       "id": "a3a172d7f03a31576daa",
       "source": "Bioengineer.org",
@@ -982,6 +1006,18 @@
       "loadedAt": "2026-10-24T05:41:58.956537+00:00",
       "tags": [
         "Rehabilitación"
+      ]
+    },
+    {
+      "id": "b39ce8481edb9143cef3",
+      "source": "Nature",
+      "title": "Predictors and clinical implications of post-stroke cognitive impairment: a retrospective study - Nature",
+      "description": "Predictors and clinical implications of post-stroke cognitive impairment: a retrospective study Nature",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hM0JBd2ltT01zOTFtanhHeEZuVHJFOVBYenU4TkIxREpVR2tFNGFRelZ3bk5VbEk3OEpYYUlYUVE2d0lUY3Y4T3ZkQ01COFBtVHUwQVhUQXUtb012ZXpn?oc=5",
+      "publishedAt": "2025-07-07T07:00:00+00:00",
+      "loadedAt": "2026-12-17T11:40:08.940822+00:00",
+      "tags": [
+        "Ictus"
       ]
     },
     {
