@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T11:40:08.940822+00:00",
+  "updatedAt": "2026-12-18T11:17:46.285912+00:00",
   "items": [
     {
       "id": "199d158b525ee23b9b0d",
@@ -948,6 +948,18 @@
       ]
     },
     {
+      "id": "ad4c35e4f7e888f462a3",
+      "source": "Neuroscience News",
+      "title": "Musicians Tune Out Distractions More Easily - Neuroscience News",
+      "description": "Musicians Tune Out Distractions More Easily Neuroscience News",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB0andVMlBQdG40RFpqaVVhUTlac2RwSEppUUpob0R0ZEtMTHdGYmRIU01IcS1qWkljWkluSkMzenBoYnFLVkJMcEdpbmZBeVotWFBMTnc3X2JNQ2pDb2FzQS1zTVRDRHFnVl8zbjE0SEVfSGVZN2NJ?oc=5",
+      "publishedAt": "2025-09-17T07:00:00+00:00",
+      "loadedAt": "2026-12-18T11:17:46.285912+00:00",
+      "tags": [
+        "Neurociencia"
+      ]
+    },
+    {
       "id": "b1dca7b83a10530b7b67",
       "source": "The New York Times",
       "title": "A Surprising (and Easy) Way to Boost Your Attention Span (Published 2025) - The New York Times",
@@ -1333,6 +1345,19 @@
       "publishedAt": "2024-06-27T00:38:43+00:00",
       "loadedAt": "2026-10-19T05:42:04.651355+00:00",
       "tags": [
+        "Neurociencia"
+      ]
+    },
+    {
+      "id": "6983fd7709ee5f70ea81",
+      "source": "Frontiers",
+      "title": "Rehabilitation of Executive Functioning in Patients with Frontal Lobe Brain Damage with Goal Management Training - Frontiers",
+      "description": "Rehabilitation of Executive Functioning in Patients with Frontal Lobe Brain Damage with Goal Management Training Frontiers",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaGRhMUxNRlVabVU1SFB6NWNhd1F0akpPM3dkZk9veW44TzdSVU56bGl6ODdrLTFZV3p5RzR4aWcyQkU4UGh3Q2ZMM2hETTZvZThDUkNMUk0tLXZwM2RQSUIwMFl0dm1PQmFyM09hZWNnano2U2FwTHlHX2dFcC15VURCbXJLUjE0VV8wRE9NTkNMX3l4dS1hdnl3?oc=5",
+      "publishedAt": "2024-06-27T00:14:17+00:00",
+      "loadedAt": "2026-12-18T11:17:46.285912+00:00",
+      "tags": [
+        "Rehabilitación",
         "Neurociencia"
       ]
     },
