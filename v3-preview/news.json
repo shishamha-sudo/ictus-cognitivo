@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T11:17:46.285912+00:00",
+  "updatedAt": "2026-12-19T10:46:03.962521+00:00",
   "items": [
     {
       "id": "199d158b525ee23b9b0d",
@@ -43,7 +43,7 @@
       "title": "Strengthening brain research to address the effects of long COVID | BRAINN Project | Results in Brief | HORIZON - CORDIS",
       "description": "Strengthening brain research to address the effects of long COVID | BRAINN Project | Results in Brief | HORIZON CORDIS",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObjNObzFtcmtrZVo4OUFrSnVreml3Nkx4Sm9kNC1OX0M0Zmw4Sy1DaXdoSzNZUllRNVU4ZWJmX2hJbU9HXzhFZENyTGVIT3NEajRBV1dwS0Y0eDRuRjI4N0QybzdtZnhDa2hJSlp5enJ6R2V1VnFYYU1vby1WcUR4NWtSbE9FblhwNC1Xc2JVS1JqWlZrMjlsVTZlUHNqeklRUmF2X2JLZVIyS3pq?oc=5",
-      "publishedAt": "2026-12-03T22:20:47+00:00",
+      "publishedAt": "2026-12-03T08:00:00+00:00",
       "loadedAt": "2026-12-04T05:57:08.812590+00:00",
       "tags": [
         "Neurociencia"
@@ -2548,5 +2548,10 @@
     "https://news.google.com/rss/search?q=ictus%20rehabilitacion%20cognitiva%20memoria%20neurorehabilitacion&hl=es&gl=ES&ceid=ES:es",
     "https://news.google.com/rss/search?q=aphasia%20cognitive%20rehabilitation%20stroke&hl=es&gl=ES&ceid=ES:es"
   ],
-  "errors": []
+  "errors": [
+    {
+      "source": "Google News",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ]
 }
