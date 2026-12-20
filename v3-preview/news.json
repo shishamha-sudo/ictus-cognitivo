@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T10:46:03.962521+00:00",
+  "updatedAt": "2026-12-20T10:49:23.040719+00:00",
   "items": [
     {
       "id": "199d158b525ee23b9b0d",
@@ -648,6 +648,19 @@
       ]
     },
     {
+      "id": "f79fedf249bfb040e897",
+      "source": "Medical University of South Carolina (MUSC)",
+      "title": "Stroke telerehabilitation emerges as promising primer for recovery - Medical University of South Carolina (MUSC)",
+      "description": "Stroke telerehabilitation emerges as promising primer for recovery Medical University of South Carolina (MUSC)",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQeXpaSTA1RktFSTl1alV6THJBZl90ckFGVGk3ZENnblQyUzNIU3RtbTRyQV82OVItbDcxLXBnZlVwcURDc1hNazZvSFpncEhnSUtiY0tzandDUEY1QmNrM2xTZ1ZvemVTSzNlVWhMZEVIZ1U?oc=5",
+      "publishedAt": "2026-01-29T08:00:00+00:00",
+      "loadedAt": "2026-12-20T10:49:23.040719+00:00",
+      "tags": [
+        "Ictus",
+        "Rehabilitación"
+      ]
+    },
+    {
       "id": "beb80ffac9141557d835",
       "source": "The Medical University of South Carolina",
       "title": "Stroke telerehabilitation emerges as promising primer for recovery - The Medical University of South Carolina",
@@ -1091,6 +1104,20 @@
       "loadedAt": "2026-12-10T20:52:17.349137+00:00",
       "tags": [
         "Neurociencia"
+      ]
+    },
+    {
+      "id": "5cf77bad5e79e63e146b",
+      "source": "Hackensack Meridian Health",
+      "title": "Four Brain-Building Activities to Boost Attention and Focus After a Stroke - Hackensack Meridian Health",
+      "description": "Four Brain-Building Activities to Boost Attention and Focus After a Stroke Hackensack Meridian Health",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNWxGNVNFTzJjWXlobHBXNHc2MGNvcGZSeGtqSEJVVG51QjVPYzdUS29Rb1Q1VloyMll4ZjdBQnh0em1oVkZHeDRsdmJnUW45V1Q2OGVxcUpNQXpDem1mR3R1SFB5ZGk2VWpDVmE1WF9HeUlFTlpmczE2U0NJVlEtVzdTcHZOUjFWU01vdmZzWEZXdk45ZzNMeXdGcXNHeEZZMEpVRFY3dTJjZnlNeHZnSEIyd0ZBclBRTjBHZ1ZUMTNPTnc3UkZNNkllektaRTMtQ1NNWXhJVjZrQjg?oc=5",
+      "publishedAt": "2025-05-15T07:00:00+00:00",
+      "loadedAt": "2026-12-20T10:49:23.040719+00:00",
+      "tags": [
+        "Ictus",
+        "Neurociencia",
+        "Atención"
       ]
     },
     {
@@ -2321,6 +2348,18 @@
       ]
     },
     {
+      "id": "ef96bab8715b2ba52156",
+      "source": "American Heart Association Journals",
+      "title": "Cognitive and Mood Assessment Tools for Use in Stroke - American Heart Association Journals",
+      "description": "Cognitive and Mood Assessment Tools for Use in Stroke American Heart Association Journals",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LS2xjVTlNTkFYUFZpM20ydE9zWndUek5RSGI4SVBQQ3dLNDVqdDdWWFEwRjliMXc1ZzVZbVB3UDZoNWxIbF9fMzVBWHVVSGJYUHk3T3ZWZEpTQ0FuMlFuS0szQXk1NHlCMVMyVQ?oc=5",
+      "publishedAt": "2017-12-28T08:00:00+00:00",
+      "loadedAt": "2026-12-20T10:49:23.040719+00:00",
+      "tags": [
+        "Ictus"
+      ]
+    },
+    {
       "id": "a301a992ef79077eeaa3",
       "source": "RNZ",
       "title": "The power of music and memories in cognitive therapy - RNZ",
@@ -2548,10 +2587,5 @@
     "https://news.google.com/rss/search?q=ictus%20rehabilitacion%20cognitiva%20memoria%20neurorehabilitacion&hl=es&gl=ES&ceid=ES:es",
     "https://news.google.com/rss/search?q=aphasia%20cognitive%20rehabilitation%20stroke&hl=es&gl=ES&ceid=ES:es"
   ],
-  "errors": [
-    {
-      "source": "Google News",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "errors": []
 }
