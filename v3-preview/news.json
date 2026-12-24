@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T12:18:15.356443+00:00",
+  "updatedAt": "2026-12-24T12:26:46.384695+00:00",
   "items": [
     {
       "id": "08f23645a5061f2a5a5f",
@@ -111,6 +111,18 @@
       "loadedAt": "2026-11-14T05:57:15.842675+00:00",
       "tags": [
         "Ictus"
+      ]
+    },
+    {
+      "id": "d1131f5943c2ba9527db",
+      "source": "Loma Linda University",
+      "title": "How serious is your brain injury? From mild concussions to life-threatening trauma - Loma Linda University",
+      "description": "How serious is your brain injury? From mild concussions to life-threatening trauma Loma Linda University",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY0NSRW85MjY1Sk1CdzlNLW9idWZLSXppZkxkbFZEdERwdEpTSXo2bWFydmsycWZDekhWN21VZ2ZPSmVVQm8xU1JpUWRmQUN1UVM0dnotNnI1a18tZlB3NWc0TE1ReVBfWlo1M2tIVVpPN21NeW5KcE5yWmJJWmpjckRhcGROM1BseTUxSlRZZTNPRzByVlVaU2Q3Q2NRbE1kMnkwX056enZnOTg?oc=5",
+      "publishedAt": "2026-11-03T08:00:00+00:00",
+      "loadedAt": "2026-12-24T12:26:46.384695+00:00",
+      "tags": [
+        "Neurociencia"
       ]
     },
     {
@@ -380,6 +392,18 @@
       ]
     },
     {
+      "id": "a0da42a2bbc5a9dde0e9",
+      "source": "Frontiers",
+      "title": "Non-invasive brain stimulation for cognitive impairment after traumatic brain injury: an umbrella review of systematic reviews - Frontiers",
+      "description": "Non-invasive brain stimulation for cognitive impairment after traumatic brain injury: an umbrella review of systematic reviews Frontiers",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNM1VUZkJBbWs4dUlnRUM0b2tTOGJyeG9tNXBtSFVwOXB1czFQS1VuX2RsYVRGY2k5ZXlpV0V6U2otZk1wRVRDMTNTaktWU0hheWxvQXZJYnR3eEdabF92VDVfenpWVDR1bzNLVnhjY3JDTk5nMjJ2a2RrcXBaNlRPYkc4M0FZMlVVbGs5WEdkNEk?oc=5",
+      "publishedAt": "2026-07-31T08:15:44+00:00",
+      "loadedAt": "2026-12-24T12:26:46.384695+00:00",
+      "tags": [
+        "Neurociencia"
+      ]
+    },
+    {
       "id": "dee3adac2be43e4c9291",
       "source": "Frontiers",
       "title": "Robot-assisted integrated cognitive-motor rehabilitation in patients with chronic stroke: a randomized controlled trial - Frontiers",
@@ -426,6 +450,19 @@
       "publishedAt": "2026-07-15T19:09:21+00:00",
       "loadedAt": "2026-10-19T05:42:04.651355+00:00",
       "tags": []
+    },
+    {
+      "id": "5130fb263605d453105b",
+      "source": "Frontiers",
+      "title": "Sex differences in memory impairments after traumatic brain injury: mechanisms and models - Frontiers",
+      "description": "Sex differences in memory impairments after traumatic brain injury: mechanisms and models Frontiers",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUS1NWmh1X0VTSFVNYUFfUGw2bFQwTnRxaHhuWmRjcEZWQ3pOalpvNlVPQlo2d0FTR2o3QUtCNGtDdG81ZjZEYmhtZnFiYWV0MHI3OGotSEF0ZXVoSlBCNW0ybXFsMENXYTdRSGhjczl0OHhEZHNWY0FERjVxWFVRcjZyc2dhb0dUelRRcDFNTlpLSTJzdFZCaGZaQ2d2V2Z3VVJv?oc=5",
+      "publishedAt": "2026-07-08T00:45:24+00:00",
+      "loadedAt": "2026-12-24T12:26:46.384695+00:00",
+      "tags": [
+        "Memoria",
+        "Neurociencia"
+      ]
     },
     {
       "id": "0156ee1188bd37185615",
@@ -525,6 +562,18 @@
       "tags": [
         "Memoria",
         "Deterioro cognitivo"
+      ]
+    },
+    {
+      "id": "0407abb99e0218b6de7e",
+      "source": "HealthCMi",
+      "title": "Acupuncture Improves Cognitive Recovery After Stroke - HealthCMi",
+      "description": "Acupuncture Improves Cognitive Recovery After Stroke HealthCMi",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPckN4cnJsRC1DVVZxM25IRmpscXh1NUNaZnFJMndaZG5aSGZVUi1ZblNfRnRPOW1CR053NnI3MFFCMVEwYmt6WkZ5YnQ5cktzc1R4OFBRME9hNkJvTUFrM2xNLWw3RF9MYmh0Q0p2TF9fTnlwZU1MNkpMcG0tRktLSHJfR2lQUQ?oc=5",
+      "publishedAt": "2026-05-02T07:00:00+00:00",
+      "loadedAt": "2026-12-24T12:26:46.384695+00:00",
+      "tags": [
+        "Ictus"
       ]
     },
     {
@@ -746,6 +795,18 @@
       "tags": [
         "Memoria",
         "Rehabilitación",
+        "Neurociencia"
+      ]
+    },
+    {
+      "id": "29912e72b92177fd58a3",
+      "source": "Frontiers",
+      "title": "Supportive enriched environment improves recovery from persistent motor and cognitive impairments after severe traumatic brain injury - Frontiers",
+      "description": "Supportive enriched environment improves recovery from persistent motor and cognitive impairments after severe traumatic brain injury Frontiers",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNakxhXzBGMm9Edy1PT0I1YUlDcmdzckR3ZFp1RnpaSjRzajRwbFcwa1NELU82VDFKc3Z3c21tSEtuMnVpZWtxTU5iNkFZa3NCOUxEVFJXMzY4RG14cDJmOG9VRmZNQTBrNFZnS05DS21BOTJweGxVQ0RIV3kyV3BqN0dkdUZDWU44aXZFWFBQNnNINEt2RnRpdEZxbUg0YkdpdkJz?oc=5",
+      "publishedAt": "2026-01-11T08:00:00+00:00",
+      "loadedAt": "2026-12-24T12:26:46.384695+00:00",
+      "tags": [
         "Neurociencia"
       ]
     },
@@ -985,6 +1046,18 @@
       ]
     },
     {
+      "id": "f05b43e085296ff3ed72",
+      "source": "Psychiatric Times",
+      "title": "The Healing Code: Harnessing Neuroplasticity for Brain Injury Recovery - Psychiatric Times",
+      "description": "The Healing Code: Harnessing Neuroplasticity for Brain Injury Recovery Psychiatric Times",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc2NhaC1qNXNsb1VKcjFBNHlPaENVcmJ4ME1ja3NuU1pGREhiSVc4NHFXYy10MG8yMk9YYmdac09NalhYdVVlcXI2ZmlhM0pEdXE5bVBJZzF4bFdLYXQwTk90SHd6YTlBcDVYdkdoeEpMSFhiNEJHQWVEX29fNjVsbFBYOWxnQXkxR0IwR0RFLWE2NHB2NnU5TkU5YUhMVThDdy1wRzVjM09qZWs?oc=5",
+      "publishedAt": "2025-09-04T07:00:00+00:00",
+      "loadedAt": "2026-12-24T12:26:46.384695+00:00",
+      "tags": [
+        "Neurociencia"
+      ]
+    },
+    {
       "id": "b1dca7b83a10530b7b67",
       "source": "The New York Times",
       "title": "A Surprising (and Easy) Way to Boost Your Attention Span (Published 2025) - The New York Times",
@@ -1067,6 +1140,19 @@
       "loadedAt": "2026-10-19T05:42:04.651355+00:00",
       "tags": [
         "Rehabilitación"
+      ]
+    },
+    {
+      "id": "f453933c1730f8065735",
+      "source": "Psychology Today",
+      "title": "The Hippocampus, Learning, Brain Injury, and Rehabilitation - Psychology Today",
+      "description": "The Hippocampus, Learning, Brain Injury, and Rehabilitation Psychology Today",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSW9sd1EwQ2hRR0ZYbzNnSzlYZTBoTEM0bnNwb3Z6bm5YTkZLOFk2WmhjOXNIdHdjSXBtcXZyemZfRXRRU1M0V3VaQUlKeER0aEtGZGl3bnY5cEJ6eGhtOHlrcGRSYlFFakh5clRJaG1YelJ2RUZYQTVRcTdkMnRXWFB6V2lMUHlDa19WbTFNSVZPdFhRRXlQM0N3bDUyeHR2YmVMdzRTTHF3UWMzZkVWX1ByR0JPNUdpQmdVSlNfbk45SkZRRG5EV25n?oc=5",
+      "publishedAt": "2025-06-26T07:00:00+00:00",
+      "loadedAt": "2026-12-24T12:26:46.384695+00:00",
+      "tags": [
+        "Rehabilitación",
+        "Neurociencia"
       ]
     },
     {
@@ -1275,6 +1361,19 @@
       ]
     },
     {
+      "id": "6d61e696b2e6ab533a8f",
+      "source": "Psychiatry Online",
+      "title": "Multicenter Evaluation of Memory Remediation in Traumatic Brain Injury With Donepezil: A Randomized Controlled Trial - Psychiatry Online",
+      "description": "Multicenter Evaluation of Memory Remediation in Traumatic Brain Injury With Donepezil: A Randomized Controlled Trial Psychiatry Online",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE02X1YxX19iOEQwMl84UFBDUnlzVGRMUzh1dTljaUJSN1A1RGgzT0VWOTB5V1oxNE9ieXhBWXVYZ0VhOWd2aUpHX2JOWi1jN0dfb2V4UFpraTRRRy1jS0IzbEZRSThkUXRPRk5QRDZ5aDMzR3RsNkFiTg?oc=5",
+      "publishedAt": "2024-12-04T08:00:00+00:00",
+      "loadedAt": "2026-12-24T12:26:46.384695+00:00",
+      "tags": [
+        "Memoria",
+        "Neurociencia"
+      ]
+    },
+    {
       "id": "08b35bbf39e6e165142b",
       "source": "Nature",
       "title": "The influence of a walk in nature on human resting brain activity: a randomized controlled trial | Scientific Reports - Nature",
@@ -1323,6 +1422,19 @@
       ]
     },
     {
+      "id": "93ce3a76bf91e429d473",
+      "source": "Nature",
+      "title": "Activity-dependent transcriptional programs in memory regulate motor recovery after stroke - Nature",
+      "description": "Activity-dependent transcriptional programs in memory regulate motor recovery after stroke Nature",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42djNqLVltZjZOclRuNmxfdlUtQjRocnlsWEFvY2lDVWlUOGtOUzl5U053d01jZEtwX3VHeVczSzZ5Smd3bGlSWHpuTEFRdmViQ2c0NzdsMGNiWU9aSEpv?oc=5",
+      "publishedAt": "2024-08-25T07:00:00+00:00",
+      "loadedAt": "2026-12-24T12:26:46.384695+00:00",
+      "tags": [
+        "Ictus",
+        "Memoria"
+      ]
+    },
+    {
       "id": "0843b7e4d2970e6d353b",
       "source": "Frontiers",
       "title": "Assessing and recovering Alzheimer’s disease: a comparative analysis of standard neuropsychological approaches and virtual reality interventions with the use of digital storytelling - Frontiers",
@@ -1332,6 +1444,18 @@
       "loadedAt": "2026-10-19T05:42:04.651355+00:00",
       "tags": [
         "Deterioro cognitivo"
+      ]
+    },
+    {
+      "id": "13d06a23b97876993b4a",
+      "source": "Psychiatrist.com",
+      "title": "Pharmacologic Management of the Sequelae of Traumatic Brain Injuries - Psychiatrist.com",
+      "description": "Pharmacologic Management of the Sequelae of Traumatic Brain Injuries Psychiatrist.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSnZWMDJ6U3VHNkFKZlg0OHRZeTJUZWpMbWMwaVhyNndKWHBOZ0RXU1VYdlRHXzM2eXdoalhjTGtiMVJUY3BSMkN4MTVPMDFoRDRZZV9qODlGSlNqY05DZXVoUU9yR0tsRFFBd3IySjhWX2dIRjl3RFpqcmNmeVN0RW5FNDM3OHVkOTl2a0QzQUg5ZmszSjNr?oc=5",
+      "publishedAt": "2024-07-16T07:00:00+00:00",
+      "loadedAt": "2026-12-24T12:26:46.384695+00:00",
+      "tags": [
+        "Neurociencia"
       ]
     },
     {
@@ -1345,6 +1469,19 @@
       "tags": [
         "Ictus",
         "Rehabilitación"
+      ]
+    },
+    {
+      "id": "9a19f417bf70f1397683",
+      "source": "Psychiatry Online",
+      "title": "SSRI Antidepressant Improves Memory Loss After Stroke - Psychiatry Online",
+      "description": "SSRI Antidepressant Improves Memory Loss After Stroke Psychiatry Online",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nNWdGQWFiUTBCMnB3VU9wUEN2Vm9GTXhRQ2RYYTlBREZjMlUxMG11dmdvRWotTkhtNVphYWpKRkkxZndMc2JMX1p4WUFfVm0xc3h2eEY4Z1VmZ2w3RnJGTG12ZXhqaGJGUUNZaVFDZjdmdEs2S1E?oc=5",
+      "publishedAt": "2024-07-09T07:39:33+00:00",
+      "loadedAt": "2026-12-24T12:26:46.384695+00:00",
+      "tags": [
+        "Ictus",
+        "Memoria"
       ]
     },
     {
@@ -1373,6 +1510,19 @@
         "Rehabilitación",
         "Neurociencia",
         "Atención"
+      ]
+    },
+    {
+      "id": "d93b45cecaae5a66382e",
+      "source": "Frontiers",
+      "title": "Is Environmental Enrichment Ready for Clinical Application in Human Post-stroke Rehabilitation? - Frontiers",
+      "description": "Is Environmental Enrichment Ready for Clinical Application in Human Post-stroke Rehabilitation? Frontiers",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeUVNVUJuUTI4MUhBWjFFckNzVjl6YmFvbDQyQ2x6SjZUajdjeHhZbkVSaTFsTGh1Z3B1RVpkdlFxcVRtMDE2UGhibUNXOFhod0FfQ3JzYVNkb0lqRjltYXM0dGd5czlMSWRSaVQybEFKMEgydGgyUlAyZDhtNUNkNy1scE9lN28zWncyUFd1S3NmeEo4TVQ4VjI4ekZqMUI4?oc=5",
+      "publishedAt": "2024-06-28T10:26:07+00:00",
+      "loadedAt": "2026-12-24T12:26:46.384695+00:00",
+      "tags": [
+        "Ictus",
+        "Rehabilitación"
       ]
     },
     {
@@ -1441,6 +1591,31 @@
       ]
     },
     {
+      "id": "53004df496ee891040a7",
+      "source": "Frontiers",
+      "title": "A neuropsychological rehabilitation service delivery model for South African adults with acquired brain injury (RSDM-SA) - Frontiers",
+      "description": "A neuropsychological rehabilitation service delivery model for South African adults with acquired brain injury (RSDM-SA) Frontiers",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQODdzdFBQd0oxcDZqNkZCVnB4QWhYcmhpbTRUZll6WTBRSm9RcnV6MURSOFhWa0dEaVBDWVItNndCMVRYclBBV29XbTdRaHh2MGhQSV8tYUVEdXlJeFRMVVZpZDBCVjNrMzk0MW1oZjJ4eW1nOUEteWNCZzdrR0JLZDRKSFVQZHlqclhZai1YcVllVG1xZExQTW9mYnJWaEo0cUdB?oc=5",
+      "publishedAt": "2024-06-25T00:47:57+00:00",
+      "loadedAt": "2026-12-24T12:26:46.384695+00:00",
+      "tags": [
+        "Rehabilitación",
+        "Neurociencia"
+      ]
+    },
+    {
+      "id": "8534f64d149977be8140",
+      "source": "Frontiers",
+      "title": "“We can all relate”: patient experience of an emotion-oriented group intervention after Acquired Brain Injury - Frontiers",
+      "description": "“We can all relate”: patient experience of an emotion-oriented group intervention after Acquired Brain Injury Frontiers",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLXhiRm1uQ2FuTXRjZ0hMeGo4XzZWVEY1QlFlRmFfQklRRkFFRmx0Y1dCcGhxdkRwUGl2X2FLb2hNTGJBVXhpQ3NtM2hHM1lYSmZYVjZKVGNJOERkUkxDMWRmZzRNVW1oNDFkbFlNaGFuVUpwVkxmdThZMHhVQU9WOGFnNlRQbWZmREdYZ2VpVWs0UQ?oc=5",
+      "publishedAt": "2024-06-19T09:36:48+00:00",
+      "loadedAt": "2026-12-24T12:26:46.384695+00:00",
+      "tags": [
+        "Neurociencia"
+      ]
+    },
+    {
       "id": "0a0489fbe6b63c1059ef",
       "source": "Frontiers",
       "title": "Editorial: Virtual, mixed and augmented reality in cognitive neuroscience and neuropsychology, volume II - Frontiers",
@@ -1461,6 +1636,32 @@
       "publishedAt": "2024-06-16T07:00:00+00:00",
       "loadedAt": "2026-10-26T05:44:58.668049+00:00",
       "tags": []
+    },
+    {
+      "id": "15a0b784d7f8b141797b",
+      "source": "Cureus",
+      "title": "Advances in Neurorehabilitation: Strategies and Outcomes for Traumatic Brain Injury Recovery - Cureus",
+      "description": "Advances in Neurorehabilitation: Strategies and Outcomes for Traumatic Brain Injury Recovery Cureus",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOV2ctQi1ITzU0T2hVbWFwdFI5QndfY3o5N0pDZG9PcU1kcGhmRWF5bF83eUkwb1daTE5ZYTVXSUNmTUJoRmJUNWRVbjJLelB4c2pqems1M0FUWUlVRmFRcjVCOW8zcGliM0d3dm5UWEgwSVd3My1yUGxjTDBkTEh3OWFoeTU4d3U2N0FhN2RRNEtjQXItMGViV3NkTnlib3dFOVFuVTJmS2xDSFdPdm10QTNmNEQ2bFo5U1Q0N25DNE1rYTRnajI0STh3?oc=5",
+      "publishedAt": "2024-06-14T07:00:00+00:00",
+      "loadedAt": "2026-12-24T12:26:46.384695+00:00",
+      "tags": [
+        "Rehabilitación",
+        "Neurociencia"
+      ]
+    },
+    {
+      "id": "868ce154eb5a2b933dc4",
+      "source": "Frontiers",
+      "title": "Implementing neuropsychological rehabilitation following severe traumatic brain injury in a low-to-middle income country: a case report - Frontiers",
+      "description": "Implementing neuropsychological rehabilitation following severe traumatic brain injury in a low-to-middle income country: a case report Frontiers",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONnpDbVV1NGFBMUpaUE1EaDEwVFpqT0gtajV4MEx5WU85eUptTWs5UEZ3TmN3Z2NYRUJXWmJrSFRtRGNTMGZ0dUNmaVB0STFxZWNUakR6VTNWc2MwdHlWek9iRFJ1TVRId1BVaERNQlhOOEZlMDNXSnQ1aGhRZ25jbEZwU0VXUFllNjk3VG5rMW1QQng2Y2VHTG1VZjI5NmZud2Nz?oc=5",
+      "publishedAt": "2024-06-11T07:00:00+00:00",
+      "loadedAt": "2026-12-24T12:26:46.384695+00:00",
+      "tags": [
+        "Rehabilitación",
+        "Neurociencia"
+      ]
     },
     {
       "id": "99b4308b0e4c0305ddea",
@@ -1662,6 +1863,19 @@
       ]
     },
     {
+      "id": "07e32cb4529e232d08e0",
+      "source": "New York University",
+      "title": "For People with Memory Struggles After Brain Injuries, Researchers Say the Brain’s Processing Speed is the Main Culprit - New York University",
+      "description": "For People with Memory Struggles After Brain Injuries, Researchers Say the Brain’s Processing Speed is the Main Culprit New York University",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOVh6VEVaOWctaUN4MlNqSW81blBuWTZGVDJ3SWp5OXFGZDkzOVlhR1VRN0FSZWxVdk8wT0g1RWNqVnhjSldEdmNCbkRERXViamZUMTRYUXRFdEh1SDRYRTZraUdPN2RCZFRXZEJiMlVzVmpvUWFzc2lsZXhFeGJ1WHBfbUZxTC1zSDU1dzFJSFZoem9RUWNnY2psOW1mTmduaWlXNUF6MmJUeFB2Ym9WZFVrUDdFSnRQN1RrOGRJYUJtWnAtRGtUdUJzd0ZwZw?oc=5",
+      "publishedAt": "2024-02-06T08:00:00+00:00",
+      "loadedAt": "2026-12-24T12:26:46.384695+00:00",
+      "tags": [
+        "Memoria",
+        "Neurociencia"
+      ]
+    },
+    {
       "id": "dca4da0609f1dbbe78d4",
       "source": "Frontiers",
       "title": "Cognition and Pain: A Review - Frontiers",
@@ -1704,6 +1918,31 @@
       "publishedAt": "2023-09-12T07:00:00+00:00",
       "loadedAt": "2026-12-07T16:58:51.278069+00:00",
       "tags": []
+    },
+    {
+      "id": "704500cbd6abdfbf89b7",
+      "source": "Nature",
+      "title": "Randomized clinical trial on the effects of a computerized cognitive training for pediatric patients with acquired brain injury or congenital malformation - Nature",
+      "description": "Randomized clinical trial on the effects of a computerized cognitive training for pediatric patients with acquired brain injury or congenital malformation Nature",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kNDNOYzVYb0pEMndCUzZybG03ekFPWE8yeExfYVYxTVZrS1NUazJfT3Y3NGhURGdqMjViM0w2QUZmUXJpT3FTQTlyeWNOYUZrVkprYm9EUlQzM3NwXzlR?oc=5",
+      "publishedAt": "2023-09-04T07:00:00+00:00",
+      "loadedAt": "2026-12-24T12:26:46.384695+00:00",
+      "tags": [
+        "Neurociencia"
+      ]
+    },
+    {
+      "id": "70a45220d23e58198bf4",
+      "source": "Medical Xpress",
+      "title": "How processing speed affects the benefits of cognitive rehabilitation for individuals with traumatic brain injury - Medical Xpress",
+      "description": "How processing speed affects the benefits of cognitive rehabilitation for individuals with traumatic brain injury Medical Xpress",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWEdoVF95dUZLeWVoX3BUWklEbmZWdElUOGFWbWlQUmM2TDJIRk1DTEhqMWhkd2p2Z21sanNkVm5JRjZneF9SczNEYk4yNU16NXNtQXp0dXc4THJJSTY3VW03WC1GTEtwbC1NaU1icEp0WWZsOUtUVXJ3dWJCY0hTaG85a3MwR2xyMU55V0hDRE5BYVNfWmNJ?oc=5",
+      "publishedAt": "2023-08-25T07:00:00+00:00",
+      "loadedAt": "2026-12-24T12:26:46.384695+00:00",
+      "tags": [
+        "Rehabilitación",
+        "Neurociencia"
+      ]
     },
     {
       "id": "5611f37f9dda70b4c389",
@@ -1858,6 +2097,18 @@
       "loadedAt": "2026-10-20T05:42:13.990541+00:00",
       "tags": [
         "Rehabilitación",
+        "Neurociencia"
+      ]
+    },
+    {
+      "id": "e75fdc7d514bf448dad6",
+      "source": "NR Times",
+      "title": "Study finds THC promotes traumatic brain injury recovery - NR Times",
+      "description": "Study finds THC promotes traumatic brain injury recovery NR Times",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMDRtajROMUNQVVYxS21pZlZ0Wk5qSHczS1ZUb1pRN0NydGRzeklzd3psN3lpa0podXZucV9qWTRhOG5qU2FEd2s5TE1kazJlMndiTnc5dW9MbV9ranhHbUp0NGVicWpjREVrSzNUZTFPa255bk42VGliTXNzRFdMN0pDYkVGdw?oc=5",
+      "publishedAt": "2022-09-07T07:00:00+00:00",
+      "loadedAt": "2026-12-24T12:26:46.384695+00:00",
+      "tags": [
         "Neurociencia"
       ]
     },
@@ -2081,6 +2332,19 @@
       ]
     },
     {
+      "id": "868a83700422ab5bbd05",
+      "source": "Nature",
+      "title": "Impaired visual working memory and reduced connectivity in undergraduates with a history of mild traumatic brain injury - Nature",
+      "description": "Impaired visual working memory and reduced connectivity in undergraduates with a history of mild traumatic brain injury Nature",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JQzFsMmNZTjVnVkZuR0Y2b2tyQ2xLQjJJMTlMZDN3M20tZUNtLW5jN1IwQW1LaTB0aTVGeWViYmZESWlPUGhKd1RsTXo4SVlTaVVwa203X1lUODFXN0tV?oc=5",
+      "publishedAt": "2021-02-02T08:00:00+00:00",
+      "loadedAt": "2026-12-24T12:26:46.384695+00:00",
+      "tags": [
+        "Memoria",
+        "Neurociencia"
+      ]
+    },
+    {
       "id": "d1ace7d304e426689533",
       "source": "American Psychological Association (APA)",
       "title": "Building games to train the brain - American Psychological Association (APA)",
@@ -2155,6 +2419,18 @@
       ]
     },
     {
+      "id": "c714e99da6cc2321ae95",
+      "source": "Medical University of South Carolina (MUSC)",
+      "title": "Reducing inflammation boosts cognitive recovery after stroke and may extend treatment window - Medical University of South Carolina (MUSC)",
+      "description": "Reducing inflammation boosts cognitive recovery after stroke and may extend treatment window Medical University of South Carolina (MUSC)",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tbkZEZF9DOW9JSjVtckhBRDlZaW1PLW90ZTE2dGNDLWtmN1FUUUw3elZTNTUybHhtb1ZaZ0FaVlJCUFo1UGVVbWZlbi02SE44NkpWZXZzcE10d1lUc1FvOEhiT2NfS2V5MGc?oc=5",
+      "publishedAt": "2020-06-01T07:00:00+00:00",
+      "loadedAt": "2026-12-24T12:26:46.384695+00:00",
+      "tags": [
+        "Ictus"
+      ]
+    },
+    {
       "id": "0f6e5a3b2f0d2150e3fc",
       "source": "Frontiers",
       "title": "Experiential Neurorehabilitation: A Neurological Therapy Based on the Enactive Paradigm - Frontiers",
@@ -2164,6 +2440,30 @@
       "loadedAt": "2026-10-19T05:42:04.651355+00:00",
       "tags": [
         "Rehabilitación"
+      ]
+    },
+    {
+      "id": "b19320d90c968a49d1f0",
+      "source": "News-Medical",
+      "title": "Is Reversing Brain Damage Possible? - News-Medical",
+      "description": "Is Reversing Brain Damage Possible? News-Medical",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRW1NN05FTkdycDdDeldNNk5hcUxFcWNUcVd0UHY5ZXVCWE5rcEVGbm9Uc3I2NTVvb3ZweV9UQThHT2p6aWhWdzdlVUJxYXhoVzI1YnNlRUducHFOdEFDaVBmaUEtalpHUGNfYVhxSVRnOEItN2wzRnVhbWVNXzZxTw?oc=5",
+      "publishedAt": "2020-04-10T07:00:00+00:00",
+      "loadedAt": "2026-12-24T12:26:46.384695+00:00",
+      "tags": [
+        "Neurociencia"
+      ]
+    },
+    {
+      "id": "778c782b1106692eeca7",
+      "source": "Nature",
+      "title": "Home-based cognitive training in pediatric patients with acquired brain injury: preliminary results on efficacy of a randomized clinical trial - Nature",
+      "description": "Home-based cognitive training in pediatric patients with acquired brain injury: preliminary results on efficacy of a randomized clinical trial Nature",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iMEhzLWF3cHdPR2ozS3lUMnNzOXc0TWVGbHBXTXRsXzV5SjVERmZVM0QxN0VzY1RkMUJaNy1wNzZuNjY2R2VTY2R6ZEJmS0pRVjZ1VGxma1MxZWl4WEhF?oc=5",
+      "publishedAt": "2020-01-29T08:00:00+00:00",
+      "loadedAt": "2026-12-24T12:26:46.384695+00:00",
+      "tags": [
+        "Neurociencia"
       ]
     },
     {
@@ -2189,6 +2489,18 @@
       "loadedAt": "2026-10-19T05:42:04.651355+00:00",
       "tags": [
         "Memoria",
+        "Rehabilitación"
+      ]
+    },
+    {
+      "id": "7e07d13736e88dff5729",
+      "source": "North Carolina Department of Health and Human Services (.gov)",
+      "title": "Vocational Rehabilitation Helps Those with TBI Find, Keep Employment - North Carolina Department of Health and Human Services (.gov)",
+      "description": "Vocational Rehabilitation Helps Those with TBI Find, Keep Employment North Carolina Department of Health and Human Services (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOazhKVWZqZkk0WnhLRGhKWDczOTlsWnFJT25POVZTdDJiX18zYmVwZnpLVlQyRmctR1VBZU1qeklmcWRtQTlLcWIxOEsxbmJkYXpjdnU1ZllBMGFqcVdwOHRqOWxUTjlvX25xamNJeFFmZmk1cTlWRzZwSnc5RjhoSHJfMWNQRU5lRmo1c0xwQmMxa2d3QUpCTzFNUHUzLUVfTGlV?oc=5",
+      "publishedAt": "2019-11-06T08:00:00+00:00",
+      "loadedAt": "2026-12-24T12:26:46.384695+00:00",
+      "tags": [
         "Rehabilitación"
       ]
     },
@@ -2249,6 +2561,19 @@
       "tags": [
         "Ictus",
         "Rehabilitación"
+      ]
+    },
+    {
+      "id": "bc6a3d2b05e6d23a8944",
+      "source": "Frontiers",
+      "title": "Procedural Memory Following Moderate-Severe Traumatic Brain Injury: Group Performance and Individual Differences on the Rotary Pursuit Task - Frontiers",
+      "description": "Procedural Memory Following Moderate-Severe Traumatic Brain Injury: Group Performance and Individual Differences on the Rotary Pursuit Task Frontiers",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNakItUTRCUXQteWVuc3o5ZjNGV2hSWVNRREU2elBZeDQ0c2sxWG9wa2ktQ2ctenh2cGprRzBSSUFWNDdsV3NYOVMtakFldXRwNVdiNmdZRGN4ZDAyUVVzNklobktMUUwwRWJBbW9yZk5ZejBxN2ZGa0RBMkFVejlVdFhldEktQnpHQ1A1aXk5eWJkNXlXRTJ3ckVR?oc=5",
+      "publishedAt": "2019-07-18T07:00:00+00:00",
+      "loadedAt": "2026-12-24T12:26:46.384695+00:00",
+      "tags": [
+        "Memoria",
+        "Neurociencia"
       ]
     },
     {
@@ -2324,6 +2649,19 @@
       ]
     },
     {
+      "id": "90ca17a7ac84f6a1ef8e",
+      "source": "Cambridge University Press & Assessment",
+      "title": "Cognitive Rehabilitation Following Traumatic Brain Injury: A Survey of Current Practice in Australia | Brain Impairment - Cambridge University Press & Assessment",
+      "description": "Cognitive Rehabilitation Following Traumatic Brain Injury: A Survey of Current Practice in Australia | Brain Impairment Cambridge University Press & Assessment",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxORjZlUmdJSDFLM2V5WURVM3ptb2V1aGl0TGxabHM4d2tEZHpFNDhCamZsNEQwcUNUaVlaeTFucWE5bC1raE5ha1VUcVBOQVNPd0RvSnNJaGN3OW40Z3ZXTDU0MFlhMjVkZ3l1MU1IS0dfeGlUMVhYa252NXhYU3dHOVhoYk1JMWllLTNidEFmQml1eVV4VDljR0REMFNPX3BZampha2FydXg4MjZlby1HVlRSTGhoa2xYX2lXbzFxUVhiR0haMm85MlY3eTl1RWlXZHRpSy1qeE1JS1pHcHYyTjh6TXFoVjRrNXY2dDNoU1pTUU4yQk5kU29QTDFtczNBMlNHVjQzRE9wYU90dEJ5Q3YtUjlpZXJsdkpIdDlMcWYtOTQ?oc=5",
+      "publishedAt": "2018-09-13T07:00:00+00:00",
+      "loadedAt": "2026-12-24T12:26:46.384695+00:00",
+      "tags": [
+        "Rehabilitación",
+        "Neurociencia"
+      ]
+    },
+    {
       "id": "2f9a99a53adcd6b94c10",
       "source": "Neurology Advisor",
       "title": "Assessing and Treating Cognitive, Mood Impairments in Patients With Stroke - Neurology Advisor",
@@ -2360,6 +2698,19 @@
       ]
     },
     {
+      "id": "b30ef4b32e9cbe01e7dd",
+      "source": "Cambridge University Press & Assessment",
+      "title": "Cognitive rehabilitation: assessment and treatment of persistentmemory impairments following ECT - Cambridge University Press & Assessment",
+      "description": "Cognitive rehabilitation: assessment and treatment of persistentmemory impairments following ECT Cambridge University Press & Assessment",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNXzU2Qm0xQmRIcnd1N1RGWG1NZDlIRHY3UUtXaGNYRkVaY2tLWVM0THZVdGxHNko3aTJUV3dHNG9ycjMzSmZwcHI5NV9ZWWR3OVo2MElGMmpiUHZzeGV1SDY2VV9fRGxEcVB5NUlkM1M0OUh3dmhhY2IyQkJ4ME9tXzBSc25kcVZSTG1qSndNVmNNYTVHXzRkdTNfZGk2Y0sxc3NmaGJEemg1azdSVF9hWjZnOTJXemZTcXhSQ2Y4aFZ0MElXblBYSVZDR0xkWHpBZzhwbzlZMXQwb1E5c3VCdTV1eXF6OXZTa3BZX1hkdWxlN0tZQV9FMmd1RklENmEyUWFudUx6aFhQeDM1dV95NDNTUGhrTjlReVJZWGRsSmF4WWVRTGoxUGZyaVBTMWowdXFyYQ?oc=5",
+      "publishedAt": "2018-01-02T08:00:00+00:00",
+      "loadedAt": "2026-12-24T12:26:46.384695+00:00",
+      "tags": [
+        "Memoria",
+        "Rehabilitación"
+      ]
+    },
+    {
       "id": "ef96bab8715b2ba52156",
       "source": "American Heart Association Journals",
       "title": "Cognitive and Mood Assessment Tools for Use in Stroke - American Heart Association Journals",
@@ -2369,6 +2720,18 @@
       "loadedAt": "2026-12-20T10:49:23.040719+00:00",
       "tags": [
         "Ictus"
+      ]
+    },
+    {
+      "id": "791859891740daa269e1",
+      "source": "U.S. Department of War (.gov)",
+      "title": "Brain Injury Sufferers Find Benefits in Music Therapy Program - U.S. Department of War (.gov)",
+      "description": "Brain Injury Sufferers Find Benefits in Music Therapy Program U.S. Department of War (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNM1JYZVNCdUVHby0tbUVJQUxOMmF1WGtMajFxcjZqOG44bU9ZNVVSU2hETWowZWNEOTBVVExPWlpRRkVHSGxzSzJILU9YZV9mVUhPUld4VTBORGxmUGNzUlF6dE1vd0NHdkZRYkQ3eFZVY253Ri13dkxnaExVZVNzLXhRQmZIQjBrT3p5dE1QdlluTGswWVVrMk03TUJxdzFSbFAwWC1VOG5xal8wQktkMjAyS2dmckFKTWJZd1dsN0t2UQ?oc=5",
+      "publishedAt": "2017-11-16T08:00:00+00:00",
+      "loadedAt": "2026-12-24T12:26:46.384695+00:00",
+      "tags": [
+        "Neurociencia"
       ]
     },
     {
@@ -2499,6 +2862,19 @@
       ]
     },
     {
+      "id": "80dc88c3e5548792a8a1",
+      "source": "NeuroNews International",
+      "title": "Kessler Foundation study shows brain activity changes after cognitive rehabilitation for TBI - NeuroNews International",
+      "description": "Kessler Foundation study shows brain activity changes after cognitive rehabilitation for TBI NeuroNews International",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZUlDaWVySjMwY1FTeUcyNkF1ZmFfVHZaTWtGb25tdF84UXYzWVJ6N3NpZlpZckNlNUFjdkpkSTVweWF0ekpKUU9YOHB6a3E1eHIxQVJHT3JEcXRWOFdkU3NkZVlmaTg2eFIyazBiZ2dLeW5FakY3aDJWRWd0QXlvVUM0Ym1zRDcwMFdERW5hc3BleE1fcUhSTEFzbTVoeXpzd2NNNU1vUHcwSVFKRnpUMjAtcmN3ZUVOYVJIbk5wSTBWRVM5MjZn?oc=5",
+      "publishedAt": "2015-07-09T07:00:00+00:00",
+      "loadedAt": "2026-12-24T12:26:46.384695+00:00",
+      "tags": [
+        "Rehabilitación",
+        "Neurociencia"
+      ]
+    },
+    {
       "id": "150d22eb5d296873947d",
       "source": "University of Nottingham",
       "title": "£1.1m study to reduce cognitive problems in people with MS - University of Nottingham",
@@ -2507,6 +2883,19 @@
       "publishedAt": "2015-03-25T07:00:00+00:00",
       "loadedAt": "2026-12-10T20:52:17.349137+00:00",
       "tags": []
+    },
+    {
+      "id": "50b34665a2858006c2da",
+      "source": "MedCentral",
+      "title": "Traumatic Brain Injury: Evaluation, Treatment, and Rehabilitation - MedCentral",
+      "description": "Traumatic Brain Injury: Evaluation, Treatment, and Rehabilitation MedCentral",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUXZ5SDFiTF9OQ3E2cTctdndzVWRodUxIazFNdUh3NlNPZHp0STgyLUJVUmk5ZmJudnRQcnNGS01zMjRLNk9KTGotYXdtaGZ3Y1lvUXZ5aHV4X3VnWmtJYTBiVnJwcFhuMDdoM3BxNk1HRXFfTjJFVEp2NGVqMWJXTzV5M0d2Qml3bGFhbVltcGZTQXBwZnozTkVYT211Ymc?oc=5",
+      "publishedAt": "2015-02-12T08:00:00+00:00",
+      "loadedAt": "2026-12-24T12:26:46.384695+00:00",
+      "tags": [
+        "Rehabilitación",
+        "Neurociencia"
+      ]
     },
     {
       "id": "6421a076489b813c67ec",
@@ -2546,6 +2935,18 @@
       ]
     },
     {
+      "id": "66f3e4b6e55925ffe727",
+      "source": "Star Tribune",
+      "title": "Brain injury patient Ellie Cizek fights for time and money - Star Tribune",
+      "description": "Brain injury patient Ellie Cizek fights for time and money Star Tribune",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeWdtTkpxckhPU3g3ZWRxeTRMTWItSVZTZlBZVzN3czM4dVVrY2lRSy1mUlo0RzNVcjBpbVpNQl96eTljb1ZtbXMwNmswX2V6WGlMeVBlcTdXTG9TUlVPR0dockdWSUJZOFZxNVNodmk5LXRoMS12c0ViOW9SX2VhX1p4U0staTc3M0JzWlY1T3pKcDFXbGtsWWJwTFo?oc=5",
+      "publishedAt": "2013-08-13T07:00:00+00:00",
+      "loadedAt": "2026-12-24T12:26:46.384695+00:00",
+      "tags": [
+        "Neurociencia"
+      ]
+    },
+    {
       "id": "aff75cc0dd72ef4d721a",
       "source": "Medscape",
       "title": "Cognitive Training Boosts Cognition After Heart Surgery - Medscape",
@@ -2553,6 +2954,16 @@
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlY1Flb2FDRWlXM2d6cC16OGNZckVlZ1J4bS1CRUxuNHhiOFRadTctdTh3Vlk3QXlsZ2hRSDM4TWNlSGJ5UXM4SFpaUmhWZ2dvdFJJNkln?oc=5",
       "publishedAt": "2012-10-01T07:00:00+00:00",
       "loadedAt": "2026-12-07T16:58:51.278069+00:00",
+      "tags": []
+    },
+    {
+      "id": "057aabc204d66a7ebdbd",
+      "source": "Cambridge University Press & Assessment",
+      "title": "Cognitive Function and Assistive Technology for Cognition: A Systematic Review - Cambridge University Press & Assessment",
+      "description": "Cognitive Function and Assistive Technology for Cognition: A Systematic Review Cambridge University Press & Assessment",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQZC1qZE5FaVU3ZDFQbnJhdWxWX1ZlRlFCR2FqdXNDTVhmcllqNzU4cV9ZR055cE52RTUxcXVkLXFXNXlmSmdNM1NseXkzc0NMWWNkMWNtTHQ5VFQwRXJpZDFZTUVMZGswWjdER0JBY1RaVTJZRzBXYWgtYkRlV1IwT0lJcHhHelZCY2h6SW5zX0p5N3hjTHZ0WDZwTHJBTjdodDdnUEtOZnR3REdXcGNkMlNYZTlOemUyLWVKQjN2MGhMWVB0c1prZHhHRTM5N0RTeTd6TVZ0bEdaRmxXTGxLU1Y3eTloZm9TWG5keklCNk55Y2FkNTdsaVRMdmZUN2Voc1FTTUlWVEhZZzZKU3BiYjhMSmNaeVFEdUZaMVhnd1U5NTZFTndTdTN5OVl4ZjdNa19KV1JPUHVCQQ?oc=5",
+      "publishedAt": "2011-12-12T08:00:00+00:00",
+      "loadedAt": "2026-12-24T12:26:46.384695+00:00",
       "tags": []
     },
     {
@@ -2565,6 +2976,19 @@
       "loadedAt": "2026-10-19T05:42:04.651355+00:00",
       "tags": [
         "Rehabilitación"
+      ]
+    },
+    {
+      "id": "ff9cbc6945d52cc0c389",
+      "source": "Cambridge University Press & Assessment",
+      "title": "Retrieval practice: A simple strategy for improving memory after traumatic brain injury - Cambridge University Press & Assessment",
+      "description": "Retrieval practice: A simple strategy for improving memory after traumatic brain injury Cambridge University Press & Assessment",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOYjFrTWJ1MThKaEtlRDVBQVJxbno0MjJpMHRidmVHVnNNMkt1QkR0b1A0d2FXTmZiVmNrc0kzTXdibWR6Mm85MV9HWHhnemxuaTNORjF2dXFVWUNDVG8tam8xV2FDeFBCWElZR3hrNHQzeXF1Y1pfZ3VVXzZyY1AwN0pEcjlrbmJ4cEJEQmJ0Nktrc01LclQ0LUNoYUdvVnJ4WTZhaUg0cmh1ZTRoUTQ3MWtfVmxUSGtldUlDZU1kVk8zZnlOUzlWNWxBVnpjWkVVRnR2V0MwRDJidnRHMV80c2xIYjJSLUVSRnBjOHpvTVRZZHJCR243bnU1ZTVHU2lxMC1yMlZ1RWstcXZVSDZsLURVa3M2TklaQ1pudEZUZ2tyX251ejdrWktYMXBhNzAtYTJfck1tQW5WQ01VNk9rclVYWUhOZw?oc=5",
+      "publishedAt": "2010-10-15T07:00:00+00:00",
+      "loadedAt": "2026-12-24T12:26:46.384695+00:00",
+      "tags": [
+        "Memoria",
+        "Neurociencia"
       ]
     },
     {
