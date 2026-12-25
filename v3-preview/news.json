@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T12:26:46.384695+00:00",
+  "updatedAt": "2026-12-25T12:12:20.097579+00:00",
   "items": [
     {
       "id": "08f23645a5061f2a5a5f",
@@ -1839,6 +1839,19 @@
       ]
     },
     {
+      "id": "43d15f67d5780f90abb1",
+      "source": "Frontiers",
+      "title": "Consciousness and the Prefrontal Parietal Network: Insights from Attention, Working Memory, and Chunking - Frontiers",
+      "description": "Consciousness and the Prefrontal Parietal Network: Insights from Attention, Working Memory, and Chunking Frontiers",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc2RtalczV2VPZ1VWWHRJZ3c5Ym1KVDk5N2dmLVQ5S1VFazZHX0JSc1BQUkNfdW5OZFY1YTBfTUNKREF4Tm9feTd5NmdxdW9EV0hEQmJXcE9TYWxJeEFTb2xVb2pIX2JVRy1LUnNrV0R5UmlUck1oU0VhdTVmMzYxc08teW5NbkJYa1p3d18xUQ?oc=5",
+      "publishedAt": "2024-02-07T16:50:53+00:00",
+      "loadedAt": "2026-12-25T12:12:20.097579+00:00",
+      "tags": [
+        "Memoria",
+        "Atención"
+      ]
+    },
+    {
       "id": "1e6bba041f974da4b188",
       "source": "Frontiers",
       "title": "Principles of Integrated Cognitive Training for Executive Attention: Application to an Instrumental Skill - Frontiers",
@@ -1884,6 +1897,19 @@
       "publishedAt": "2024-02-05T15:31:47+00:00",
       "loadedAt": "2026-12-03T04:59:58.723465+00:00",
       "tags": []
+    },
+    {
+      "id": "78c9d235c7a9893f6914",
+      "source": "Frontiers",
+      "title": "Working Memory From the Psychological and Neurosciences Perspectives: A Review - Frontiers",
+      "description": "Working Memory From the Psychological and Neurosciences Perspectives: A Review Frontiers",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOX0ozeVhWdWNrRGZLcGdKY2luUmhQNkZCZWcyVWxEaXdWTzVNMW9pN2ZMZG5acy1IWWpic2w3bFZPSHhCSzRUb2YwUlAtQnFyMkxLcEQxcUl4ZFQtQl8tOElMVWhVRDhwa1ZQSmhNc0lhbklxd19LckRlOTVUMHZ3VWdUNElpNkNvQW5IUGx3OA?oc=5",
+      "publishedAt": "2024-02-05T11:00:00+00:00",
+      "loadedAt": "2026-12-25T12:12:20.097579+00:00",
+      "tags": [
+        "Memoria",
+        "Neurociencia"
+      ]
     },
     {
       "id": "e6976373996b249bc644",
@@ -2291,6 +2317,18 @@
       "tags": [
         "Ictus",
         "Neurociencia"
+      ]
+    },
+    {
+      "id": "d80003414ccb1486c3b6",
+      "source": "Frontiers",
+      "title": "Use of Music Therapy as an Audiological Rehabilitation Tool in the Elderly Population: A Mini-Review - Frontiers",
+      "description": "Use of Music Therapy as an Audiological Rehabilitation Tool in the Elderly Population: A Mini-Review Frontiers",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR2ozTjVUMkJlOVFidGhQR2RkbzJEbmVNSHdld2JrNm9MQi1wakxzNXVmVGpzR09waUdvdnpPeVludk82V1pVSG52aHV3VjJFd29rVHZzMExyTWRVM1Bzb1lzUmJuRXlTWG1IMk84S3FlYjFrb0ZtcXMyWFpFMjBxZnl1ek5SV0tTVGw2T01BNmtGdms?oc=5",
+      "publishedAt": "2021-09-15T07:00:00+00:00",
+      "loadedAt": "2026-12-25T12:12:20.097579+00:00",
+      "tags": [
+        "Rehabilitación"
       ]
     },
     {
