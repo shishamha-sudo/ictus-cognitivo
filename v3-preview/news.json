@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T14:15:36.413323+00:00",
+  "updatedAt": "2026-12-29T13:31:11.144322+00:00",
   "items": [
     {
       "id": "08f23645a5061f2a5a5f",
@@ -3097,5 +3097,18 @@
     "https://news.google.com/rss/search?q=ictus%20rehabilitacion%20cognitiva%20memoria%20neurorehabilitacion&hl=es&gl=ES&ceid=ES:es",
     "https://news.google.com/rss/search?q=aphasia%20cognitive%20rehabilitation%20stroke&hl=es&gl=ES&ceid=ES:es"
   ],
-  "errors": []
+  "errors": [
+    {
+      "source": "Google News",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Google News",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Google News",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ]
 }
