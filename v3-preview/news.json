@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T13:31:11.144322+00:00",
+  "updatedAt": "2026-12-30T12:50:02.626469+00:00",
   "items": [
     {
       "id": "08f23645a5061f2a5a5f",
@@ -2174,6 +2174,19 @@
       ]
     },
     {
+      "id": "e2f1feda5630c5d38731",
+      "source": "MedPage Today",
+      "title": "Early Data Mixed for Home-Based Brain Stimulation After Stroke - MedPage Today",
+      "description": "Early Data Mixed for Home-Based Brain Stimulation After Stroke MedPage Today",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA1NTVjVkJjNk9aai1OVkdkVnRfd3hOUFVRenNtcVBzRHAxY1puRlV6SGtTeFhGb2tBNUhzUVphTWpVTHY4dWF6ZFIyVXVsV3pOZ2lGOXFHVXBfeEV5Mi1lcXQwaw?oc=5",
+      "publishedAt": "2022-08-18T07:00:00+00:00",
+      "loadedAt": "2026-12-30T12:50:02.626469+00:00",
+      "tags": [
+        "Ictus",
+        "Neurociencia"
+      ]
+    },
+    {
       "id": "6a5de800f2aa045e3cec",
       "source": "American Heart Association Journals",
       "title": "Home-Based Transcranial Direct Current Stimulation to Enhance Cognition in Stroke: Randomized Controlled Trial - American Heart Association Journals",
@@ -3097,18 +3110,5 @@
     "https://news.google.com/rss/search?q=ictus%20rehabilitacion%20cognitiva%20memoria%20neurorehabilitacion&hl=es&gl=ES&ceid=ES:es",
     "https://news.google.com/rss/search?q=aphasia%20cognitive%20rehabilitation%20stroke&hl=es&gl=ES&ceid=ES:es"
   ],
-  "errors": [
-    {
-      "source": "Google News",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Google News",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Google News",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "errors": []
 }
