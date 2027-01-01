@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-31T13:05:33.834577+00:00",
+  "updatedAt": "2027-01-01T13:39:15.491380+00:00",
   "items": [
+    {
+      "id": "ce634f9cbb0fe6ba9162",
+      "source": "PsyPost",
+      "title": "Mild electrical brain stimulation paired with brain training eases anxiety and sleepiness after COVID-19, small trial suggests - PsyPost",
+      "description": "Mild electrical brain stimulation paired with brain training eases anxiety and sleepiness after COVID-19, small trial suggests PsyPost",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNFd6Sjh4QmFyamZNLUpxQXlsQ3FYVElWV1NWVHZhRFQxVWhwWEtiMHhkWHhhcjJDdTZGemdpc0l0RXRGYU9WNXN0UDVha0dtd2xPNW9oTjJuMnJ6c3BkY25JR3lZdk1zM1NLSTd4a1VoQ2VCbHpnMmVodlFUOVZkTVJhWHp0RUVmS3FMM0c5YThsa2lPN1JGUXVfcEw4T05RaTdDam9GekdhOWVPMVFUTlN5WTloUWtLRnRIam10ejh5b21tY1RadHhHYmR3d0RaWWFCMGVtTGVsa1NSRGgzMHlTNnc?oc=5",
+      "publishedAt": "2026-12-27T13:11:49+00:00",
+      "loadedAt": "2027-01-01T13:39:15.491380+00:00",
+      "tags": [
+        "Neurociencia"
+      ]
+    },
     {
       "id": "08f23645a5061f2a5a5f",
       "source": "Bioengineer.org",
@@ -1408,6 +1420,18 @@
       ]
     },
     {
+      "id": "e292e9dc19d0af128acf",
+      "source": "Directivos y Empresas",
+      "title": "El ictus es responsable de una alta tasa de discapacidad en adultos - Directivos y Empresas",
+      "description": "El ictus es responsable de una alta tasa de discapacidad en adultos Directivos y Empresas",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZVlPVHltTnVJeW9sZVF3VEtrd0xVclpvVmRhcUxWQ1FlWDZtX0tJYXNUNzR6WExiQjBuYmxIeHBKbW1xcTduQlFkVk1GX2poQlFtZFBVcGxZS29udV9SMnNZX2hXTUdmeUYtcDVKWi1DZ1NVVFh1YVBXTklkX1JNNlBPTHMwLUxXNnNpbE95RW41cHNVR0xSNGtNQ29kSHptZmxBNGNRYTZsQUVVRExITTRZbDJFMnPSAbcBQVVfeXFMUGVZT1R5bU51SXlvbGVRd1RLa3dMVXJab1ZkYXFMVkNRZVg2bV9LSWFzVDc0elhMYkIwbmJsSHhwSm1tcXE3bkJRZFZNRl9qaEJRbWRQVXBsWUtvbnVfUjJzWV9oV01HZnlGLXA1SlotQ2dTVVRYdWFQV05JZF9STTZQT0xzMC1MVzZzaWxPeUVuNXBzVUdMUjRrTUNvZEh6bWZsQTRjUWE2bEFFVURMSE00WWwyRTJz?oc=5",
+      "publishedAt": "2024-10-28T07:00:00+00:00",
+      "loadedAt": "2027-01-01T13:39:15.491380+00:00",
+      "tags": [
+        "Ictus"
+      ]
+    },
+    {
       "id": "04f30c3c15f92720d569",
       "source": "Nature",
       "title": "Systematic review and meta-analysis of standalone digital interventions for cognitive symptoms in people without dementia - Nature",
@@ -2302,6 +2326,18 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41SERUb05LU2JKVS1vdFpRMTFKM1ZVd0ZQRjdYMnZEazIwUjczd1VqemIyWmkxMk44eUotSmNUQVhrUUlKV1c4ZE15WTU1MnRXbEtTeUp0emtsVk9QQU9xNHZ3V2tmYUJOVC1XVA?oc=5",
       "publishedAt": "2022-03-09T08:00:00+00:00",
       "loadedAt": "2026-10-19T05:42:04.651355+00:00",
+      "tags": [
+        "Ictus"
+      ]
+    },
+    {
+      "id": "c667d6fd6043a72ae2cd",
+      "source": "Frontiers",
+      "title": "Resting-State Beta-Band Recovery Network Related to Cognitive Improvement After Stroke - Frontiers",
+      "description": "Resting-State Beta-Band Recovery Network Related to Cognitive Improvement After Stroke Frontiers",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYUVQcjQ5b1RkYlc4TUE0blpzaWZlMDROU0V1ZmM2NG9pNzd4ODBvV29PMUxZSkpXS05xQkYydzR1Nms0VzBpT0p2NjhVcWZqcFFnOGJmVGwzU3VHS0ZBMGZNcHdSQXRNOGFmVTJLTVRsQXdZSWYtaUFRR3haUXdFTUdoRi1vemNiMkVFZW1OMA?oc=5",
+      "publishedAt": "2022-02-24T08:00:00+00:00",
+      "loadedAt": "2027-01-01T13:39:15.491380+00:00",
       "tags": [
         "Ictus"
       ]
